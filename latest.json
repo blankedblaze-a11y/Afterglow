@@ -1,6 +1,6 @@
 {
-  "version": "0.0.2",
-  "url": "https://github.com/blankedblaze-a11y/Afterglow/releases/download/0.0.2/Afterglow.bin",
-  "sha256": "663244fe4deea25e14eba8a3e069c29e2f1a1eaaee023aa2c8fe75417ff967f1",
-  "notes": "First release!"
+  "version": "0.0.3",
+  "url": "https://github.com/blankedblaze-a11y/Afterglow/releases/download/0.0.3/Afterglow.bin",
+  "sha256": "5d489d972efe25d72ac8538b30def4fa69ba78abad324665e99bf277c4303a38",
+  "notes": "Clearer network errors, download retry + size, @deleted fix"
 }
