@@ -13,8 +13,9 @@ Preview your themes, play their music, and download 3DS themes from **Themezer**
 - **One-button apply.** Press A, then go back to the Home Menu to see it.
 - **Theme music.** Press X to hear a theme's song.
 - **Get themes.** Browse and search **Themezer** and **ThemePlaza** right on your console.
+- **QR scanner.** Point the camera at a theme's QR code to download it straight away.
 - **Automatic conversion.** 3DS themes become Aurora themes: the wallpaper (without the 3DS Home Menu icons), the music, and the name and author.
-- **Safe delete.** Deleted themes go to `themes/_deleted` instead of being erased.
+- **Safe delete.** Deleted themes go to `themes/@deleted` instead of being erased.
 - **Updates itself.** When a new version is out, Afterglow asks if you want it.
 
 ## 📋 Requirements
@@ -47,6 +48,7 @@ Preview your themes, play their music, and download 3DS themes from **Themezer**
 | Button | Does |
 |---|---|
 | A | download and install |
+| Right | scan a theme's QR code |
 | X | switch Themezer ↔ ThemePlaza |
 | Y | search |
 | SELECT | change the order (Themezer) |
@@ -72,7 +74,7 @@ Afterglow only reads and writes inside **`SD:/Aurora`**: your themes, `theme.txt
 - **AuroraOS** by TeamAuroraOS, and thanks to the Aurora Discord
 - **Themezer** and **ThemePlaza**, for hosting the themes. All themes belong to their creators.
 - **Themezer-3DS** and **3dbrew**, for documenting the 3DS theme and music formats
+- **quirc** by Daniel Beer, for reading QR codes
 - Afterglow isn't affiliated with Nintendo, Themezer or ThemePlaza.
 
----
-*Afterglow is closed source. Please don't re-upload the app elsewhere; link here instead.*
+## 📜
